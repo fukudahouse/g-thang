@@ -34,6 +34,8 @@ h2{font-size:28px;margin:0 0 18px;color:var(--gold)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
 @media(max-width:760px){.two{grid-template-columns:1fr}}
 .two img{width:100%;border-radius:12px}
+.tees{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.tees img{display:block;height:auto}
 audio{width:100%;margin-top:10px}
 table{width:100%;border-collapse:collapse}
 td{padding:10px 8px;border-bottom:1px solid #1c2a5e;vertical-align:top}
@@ -80,7 +82,10 @@ footer{padding:36px 0 60px;color:var(--mute);font-size:14.5px;border-top:1px sol
 
 <section>
   <div class="wrap two">
-    <img src="tee.jpg" alt="G-Thang Chain Tee, navy with a gold chain and the G-Thang piece" style="max-width:420px;width:100%;margin:auto;display:block;border-radius:12px">
+    <div class="tees">
+      <img src="tee-photo.jpg" alt="Model wearing the navy G-Thang Chain Tee, front view">
+      <img src="tee.jpg" alt="G-Thang Chain Tee, navy with a gold chain and the G-Thang piece">
+    </div>
     <div>
       <h2>Free tee with your order</h2>
       <p>Every G-Thang order comes with the <b>G-Thang Chain Tee</b>, free. Navy, with the gold chain and iced-out G-Thang piece on the front and the synth on the back.</p>
